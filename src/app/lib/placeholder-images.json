@@ -1,0 +1,22 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-finance",
+      "description": "Abstract financial growth visualization",
+      "imageUrl": "https://picsum.photos/seed/pocketwise-hero/1200/800",
+      "imageHint": "finance growth"
+    },
+    {
+      "id": "auth-background",
+      "description": "Clean workspace for financial planning",
+      "imageUrl": "https://picsum.photos/seed/pocketwise-auth/800/1200",
+      "imageHint": "minimal workspace"
+    },
+    {
+      "id": "dashboard-placeholder",
+      "description": "Modern financial dashboard concept",
+      "imageUrl": "https://picsum.photos/seed/pocketwise-dash/600/400",
+      "imageHint": "analytics chart"
+    }
+  ]
+}
